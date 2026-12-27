@@ -1,22 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 68" role="img" aria-label="Sunset Deck Bar — Trancoso">
-  <defs>
-    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFD166"/>
-      <stop offset="60%" stop-color="#F28F3B"/>
-      <stop offset="100%" stop-color="#E45D35"/>
-    </linearGradient>
-  </defs>
-  <!-- Sun sinking over wooden deck slats / Atlantic horizon -->
-  <g transform="translate(6, 6)">
-    <circle cx="28" cy="28" r="26" fill="#0E3A47" stroke="#F4B24B" stroke-width="1.5"/>
-    <!-- Half sun -->
-    <path d="M 11 31 A 17 17 0 0 1 45 31 Z" fill="url(#sunGrad)"/>
-    <!-- Deck / wave horizon bars -->
-    <line x1="9" y1="35" x2="47" y2="35" stroke="#F3EDE3" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="13" y1="40.5" x2="43" y2="40.5" stroke="#F4B24B" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="18" y1="45.5" x2="38" y2="45.5" stroke="#E46B39" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 68" role="img" aria-label="Sunset Deck Bar — Trancoso">
+  <!-- Official Sunset Deck Bar mangrove-sun emblem -->
+  <g transform="translate(4, 2) scale(0.56)">
+    <!-- 5 fanned teardrop leaves above sun -->
+    <path d="M 54 6 C 46 14, 46 24, 54 30 C 62 24, 62 14, 54 6 Z" fill="none" stroke="#DE8A45" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M 27 12 C 25 22, 30 30, 39 32 C 42 23, 37 15, 27 12 Z" fill="none" stroke="#DE8A45" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M 81 12 C 83 22, 78 30, 69 32 C 66 23, 71 15, 81 12 Z" fill="none" stroke="#DE8A45" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M 16 40 C 23 48, 33 49, 41 44 C 35 36, 25 35, 16 40 Z" fill="none" stroke="#DE8A45" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M 92 40 C 85 48, 75 49, 67 44 C 73 36, 83 35, 92 40 Z" fill="none" stroke="#DE8A45" stroke-width="3.6" stroke-linejoin="round"/>
+    <!-- Radiating stems -->
+    <line x1="54" y1="33" x2="54" y2="48" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <line x1="40" y1="35" x2="52" y2="49" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <line x1="68" y1="35" x2="56" y2="49" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <!-- Golden sun circle -->
+    <circle cx="54" cy="72" r="24" fill="#FDE58E" stroke="#DE8A45" stroke-width="3.6"/>
+    <!-- Central trunk + 3 pairs of arching mangrove aerial roots -->
+    <line x1="54" y1="48" x2="54" y2="98" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 54 54 C 46 66, 20 72, 16 96" fill="none" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 54 54 C 62 66, 88 72, 92 96" fill="none" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 54 66 C 46 75, 29 80, 26 96" fill="none" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 54 66 C 62 75, 79 80, 82 96" fill="none" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 54 78 C 48 84, 39 88, 37 96" fill="none" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 54 78 C 60 84, 69 88, 71 96" fill="none" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <!-- 2 parallel wavy river lines -->
+    <path d="M 16 105 Q 28 113, 41 105 T 67 105 T 92 105" fill="none" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 16 114 Q 28 122, 41 114 T 67 114 T 92 114" fill="none" stroke="#DE8A45" stroke-width="3.4" stroke-linecap="round"/>
   </g>
-  <!-- Coastal Wordmark -->
-  <text x="72" y="34" fill="#F3EDE3" font-family="'Plus Jakarta Sans', -apple-system, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="2.8">SUNSET</text>
-  <text x="73" y="51" fill="#F4B24B" font-family="'Plus Jakarta Sans', -apple-system, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="3.2">DECK BAR · NATIVOS</text>
+  <!-- Official Wordmark -->
+  <text x="72" y="36" fill="#FFFFFF" font-family="'Plus Jakarta Sans', -apple-system, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="1.8">SUNSET</text>
+  <text x="74" y="54" fill="#FDE58E" font-family="'Plus Jakarta Sans', -apple-system, Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="5.2">DECK BAR</text>
 </svg>
