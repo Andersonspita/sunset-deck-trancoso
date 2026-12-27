@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunset Deck Bar Trancoso — Praia dos Nativos | Drinks & Pôr do Sol</title>
+  <meta name="description" content="Sunset Deck Bar na Praia dos Nativos, Rua Dudu Vinhas, Trancoso — BA. Drinks autorais, ceviche fresco, daybeds frente ao mar e o melhor pôr do sol (4,8 ★)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-sunset-deck.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-row">
+      <a href="#topo" aria-label="Sunset Deck Bar Trancoso">
+        <img class="logo-img" src="assets/logo-sunset-deck.svg" alt="Sunset Deck Bar — Praia dos Nativos" width="280" height="68" />
+      </a>
+      <div class="topbar-right">
+        <div class="lang-toggle" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#reservar" class="wa-pill nowrap" data-i18n="waTop">Reservar Deck</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- GOLDEN-HOUR HERO + 3-STAGE SUNSET TIMELINE -->
+    <section class="hero">
+      <div class="shell">
+        <div class="hero-stack">
+          <div>
+            <span class="beach-tag" data-i18n="beachTag">Praia dos Nativos · Trancoso, BA</span>
+            <h1 class="hero-h1" data-i18n-html="heroTitle">Pé na areia, drinks autorais e o <span>pôr do sol</span> mais disputado dos Nativos.</h1>
+            <p class="hero-copy" data-i18n="heroCopy">
+              Na Rua Dudu Vinhas, o Sunset Deck Bar combina espreguiçadeiras frente ao mar, ceviche fresco, frutos do mar na brasa e trilha sonora de fim de tarde em Trancoso.
+            </p>
+            <div class="hero-ctas">
+              <a href="#reservar" class="btn btn-coral" data-i18n="ctaBook">Reservar Daybed / Mesa</a>
+              <a href="#menu" class="btn btn-glass" data-i18n="ctaMenu">Ver drinks &amp; petiscos</a>
+            </div>
+          </div>
+
+          <div class="deck-window">
+            <span class="rating-pill nowrap" data-i18n="rating">4,8 ★ · Praia dos Nativos</span>
+            <img src="assets/deck-ceviche.jpg" alt="Ceviche fresco e camarões grelhados no deck frente ao mar do Sunset Deck Bar na Praia dos Nativos" width="1040" height="780" />
+          </div>
+        </div>
+
+        <div class="sunset-timeline">
+          <article class="stage-card">
+            <div class="stage-time nowrap">10h</div>
+            <div>
+              <h2 data-i18n="st1Title">Praia &amp; Daybeds</h2>
+              <p data-i18n="st1Desc">Chegue cedo para curtir a maré, o sol da Bahia e serviço direto no deck.</p>
+            </div>
+          </article>
+          <article class="stage-card">
+            <div class="stage-time nowrap">16h30</div>
+            <div>
+              <h2 data-i18n="st2Title">Golden Hour &amp; Som</h2>
+              <p data-i18n="st2Desc">O céu dos Nativos ganha tons dourados com drinks refrescantes e música selecionada.</p>
+            </div>
+          </article>
+          <article class="stage-card">
+            <div class="stage-time nowrap">18h+</div>
+            <div>
+              <h2 data-i18n="st3Title">Drinks &amp; Petiscos</h2>
+              <p data-i18n="st3Desc">Ceviches, camarões na brasa e coquetelaria tropical para fechar o dia de praia.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DRINKS & COASTAL BITES (DRIFTWOOD LIGHT BAND) -->
+    <section class="menu-band" id="menu">
+      <div class="shell">
+        <span class="kicker" data-i18n="menuKicker">Bar &amp; Cozinha de Praia</span>
+        <h2 class="heading" data-i18n="menuTitle">Sabores leves para acompanhar a brisa do mar.</h2>
+        <p class="subcopy" data-i18n="menuSub">Alterne entre nossa coquetelaria de pôr do sol e os petiscos frescos do litoral baiano.</p>
+
+        <div class="seg-switch" role="tablist" aria-label="Menu do deck">
+          <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-tab="drinks" data-i18n="tabDrinks">Drinks Autorais</button>
+          <button type="button" class="seg-btn" role="tab" aria-selected="false" data-tab="food" data-i18n="tabFood">Petiscos do Mar</button>
+        </div>
+
+        <div class="cards-grid">
+          <article class="deck-card" data-group="drinks">
+            <div class="deck-card-top"><h3 data-i18n="c1T">Nativos Passion Spritz</h3><span class="deck-tag nowrap" data-i18n="c1B">Assinatura</span></div>
+            <p data-i18n="c1D">Maracujá fresco da Bahia, espumante brut, toque de alecrim e gelo translúcido.</p>
+          </article>
+          <article class="deck-card" data-group="drinks">
+            <div class="deck-card-top"><h3 data-i18n="c2T">Caipirinha de Caju &amp; Gengibre</h3><span class="deck-tag nowrap" data-i18n="c2B">Tropical</span></div>
+            <p data-i18n="c2D">Caju fresco macerado, cachaça artesanal, limão tahiti e nota suave de gengibre.</p>
+          </article>
+          <article class="deck-card" data-group="drinks">
+            <div class="deck-card-top"><h3 data-i18n="c3T">Sunset Mule Trancoso</h3><span class="deck-tag nowrap" data-i18n="c3B">Mais pedido</span></div>
+            <p data-i18n="c3D">Vodka premium, espuma cítrica de gengibre artesanal e hortelã fresca.</p>
+          </article>
+          <article class="deck-card" data-group="drinks">
+            <div class="deck-card-top"><h3 data-i18n="c4T">Gin Tônica Manga &amp; Especiarias</h3><span class="deck-tag nowrap" data-i18n="c4B">Refrescante</span></div>
+            <p data-i18n="c4D">Gin botânico, lâminas de manga madura, tônica gelada e zimbro.</p>
+          </article>
+
+          <article class="deck-card is-hidden" data-group="food">
+            <div class="deck-card-top"><h3 data-i18n="c5T">Ceviche de Peixe Branco &amp; Manga</h3><span class="deck-tag nowrap" data-i18n="c5B">Fresco do dia</span></div>
+            <p data-i18n="c5D">Peixe do dia marinado no limão, cubos de manga, cebola roxa, coentro e chips de banana-da-terra.</p>
+          </article>
+          <article class="deck-card is-hidden" data-group="food">
+            <div class="deck-card-top"><h3 data-i18n="c6T">Espetinho de Camarão na Brasa</h3><span class="deck-tag nowrap" data-i18n="c6B">Mais pedido</span></div>
+            <p data-i18n="c6D">Camarões grelhados no azeite de ervas com limão tostado e molho cítrico da casa.</p>
+          </article>
+          <article class="deck-card is-hidden" data-group="food">
+            <div class="deck-card-top"><h3 data-i18n="c7T">Iscas de Peixe Crocante</h3><span class="deck-tag nowrap" data-i18n="c7B">Para compartilhar</span></div>
+            <p data-i18n="c7D">Filé de peixe local empanado leve, servido com aioli de limão siciliano.</p>
+          </article>
+          <article class="deck-card is-hidden" data-group="food">
+            <div class="deck-card-top"><h3 data-i18n="c8T">Dadinhos de Tapioca com Geleia</h3><span class="deck-tag nowrap" data-i18n="c8B">Baiano</span></div>
+            <p data-i18n="c8D">Crocantes por fora e macios por dentro com geleia artesanal de pimenta agridoce.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHATSAPP QUICK-BOOKER -->
+    <section class="book-band" id="reservar">
+      <div class="shell">
+        <div class="book-box">
+          <span class="kicker kicker--sun" data-i18n="bookKicker">Reserva Rápida · WhatsApp Direto</span>
+          <h2 class="heading" data-i18n="bookTitle">Garanta sua mesa ou daybed no pôr do sol.</h2>
+          <p class="subcopy subcopy--light" data-i18n="bookSub">Escolha a experiência e abra o atendimento direto no WhatsApp oficial (73) 98145-9802.</p>
+
+          <form id="book-form">
+            <div class="book-fields">
+              <div class="field">
+                <label for="bk-name" data-i18n="lblName">Seu nome</label>
+                <input id="bk-name" type="text" required placeholder="Ex.: Lucas Almeida" />
+              </div>
+              <div class="field">
+                <label for="bk-exp" data-i18n="lblExp">Experiência</label>
+                <select id="bk-exp">
+                  <option value="Daybed Frente ao Mar">Daybed Frente ao Mar</option>
+                  <option value="Mesa no Deck — Pôr do Sol">Mesa no Deck — Pôr do Sol</option>
+                  <option value="Grupo / Comemoração">Grupo / Comemoração</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="bk-size" data-i18n="lblSize">Pessoas</label>
+                <select id="bk-size">
+                  <option value="2">2</option>
+                  <option value="4">4</option>
+                  <option value="6">6</option>
+                  <option value="8+">8+</option>
+                </select>
+              </div>
+            </div>
+            <div class="book-actions">
+              <button type="submit" class="btn btn-coral" data-i18n="btnWa">Enviar pedido no WhatsApp →</button>
+              <a href="tel:+5573981459802" class="btn btn-glass nowrap">(73) 98145-9802</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT & GOOGLE MAPS EMBED -->
+    <section class="visit-band" id="visite">
+      <div class="shell">
+        <span class="kicker kicker--sun" data-i18n="visitKicker">Localização · Praia dos Nativos</span>
+        <h2 class="heading" data-i18n="visitTitle">Rua Dudu Vinhas — Pé na areia em Trancoso.</h2>
+        <p class="subcopy subcopy--light" data-i18n="visitSub">Fácil acesso descendo do Quadrado rumo à Praia dos Nativos.</p>
+
+        <div class="visit-layout">
+          <div class="visit-list">
+            <div class="v-tile">
+              <h3 data-i18n="vAddrH">Endereço</h3>
+              <p data-i18n="vAddr1">Praia dos Nativos, Rua Dudu Vinhas</p>
+              <p data-i18n="vAddr2">Trancoso, Porto Seguro — BA · CEP 45818-000</p>
+            </div>
+            <div class="v-tile">
+              <h3 data-i18n="vContactH">WhatsApp &amp; Reservas</h3>
+              <p data-i18n="vContact1">(73) 98145-9802 — Atendimento direto para mesas e daybeds</p>
+            </div>
+          </div>
+
+          <div class="map-wrap">
+            <iframe
+              class="map-frame"
+              title="Mapa — Sunset Deck Bar Trancoso, Praia dos Nativos"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Sunset%20Deck%20Bar%20Trancoso%2C%20Praia%20dos%20Nativos%2C%20Trancoso%20BA&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            ></iframe>
+            <div class="map-foot">
+              <span data-i18n="mapLabel">Praia dos Nativos, Rua Dudu Vinhas — Trancoso</span>
+              <a
+                class="nowrap"
+                href="https://www.google.com/maps/search/?api=1&query=Sunset+Deck+Bar+Trancoso+Praia+dos+Nativos+Trancoso+BA"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="mapLink"
+              >Abrir no Google Maps →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <img class="footer-logo" src="assets/logo-sunset-deck.svg" alt="Sunset Deck Bar Trancoso" width="280" height="68" />
+      <p class="footer-meta" data-i18n="footerMeta">Praia dos Nativos · Rua Dudu Vinhas · Trancoso, BA · WhatsApp (73) 98145-9802</p>
+      <p class="footer-credit" data-i18n="footerCredit">Demonstração comercial exclusiva desenvolvida por Anderson de Souza Pita.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

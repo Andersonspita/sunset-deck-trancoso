@@ -1,0 +1,614 @@
+:root {
+  --ocean-950: #082028;
+  --ocean-900: #0c2e39;
+  --ocean-800: #13414f;
+  --driftwood: #f3ede3;
+  --driftwood-2: #e7ded0;
+  --coral: #e46b39;
+  --coral-bright: #f28450;
+  --sun: #f4b24b;
+  --ink-light: #f3ede3;
+  --ink-soft: #b8cfd6;
+  --ink-dark: #0c2e39;
+  --muted-dark: #43616b;
+  --line-ocean: rgba(243, 237, 227, 0.14);
+  --line-sun: rgba(244, 178, 75, 0.35);
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--ocean-950);
+  color: var(--ink-light);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  background: var(--ocean-950);
+  color: var(--ink-light);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+.nowrap {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.shell {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =========================================================
+   COASTAL GLASS HEADER
+   ========================================================= */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(8, 32, 40, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line-ocean);
+}
+
+.topbar-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+.logo-img {
+  height: 40px;
+  width: auto;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  border: 1px solid var(--line-sun);
+  border-radius: 999px;
+  padding: 2px;
+}
+
+.lang-btn {
+  border: 0;
+  background: transparent;
+  color: var(--ink-soft);
+  padding: 5px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lang-btn[aria-pressed='true'] {
+  background: var(--sun);
+  color: var(--ocean-950);
+}
+
+.wa-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: var(--coral);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.wa-pill:hover {
+  background: var(--coral-bright);
+}
+
+/* =========================================================
+   GOLDEN-HOUR HERO + 3-STAGE SUNSET TIMELINE
+   ========================================================= */
+.hero {
+  padding: 28px 0 46px;
+  background:
+    radial-gradient(circle at 85% 0%, rgba(244, 178, 75, 0.22), transparent 46%),
+    radial-gradient(circle at 10% 35%, rgba(228, 107, 57, 0.18), transparent 44%),
+    linear-gradient(180deg, var(--ocean-900) 0%, var(--ocean-950) 100%);
+}
+
+.hero-stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.beach-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line-sun);
+  background: rgba(244, 178, 75, 0.1);
+  color: var(--sun);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.hero-h1 {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 7.8vw, 3.7rem);
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--ink-light);
+}
+
+.hero-h1 span {
+  color: var(--sun);
+  font-style: italic;
+}
+
+.hero-copy {
+  margin: 0 0 22px;
+  color: var(--ink-soft);
+  font-size: 15.5px;
+  max-width: 50ch;
+}
+
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s var(--ease), background 0.2s;
+}
+
+.btn-coral {
+  background: var(--coral);
+  color: #fff;
+}
+
+.btn-coral:hover {
+  background: var(--coral-bright);
+  transform: translateY(-1px);
+}
+
+.btn-glass {
+  background: rgba(243, 237, 227, 0.08);
+  border-color: var(--line-ocean);
+  color: var(--ink-light);
+}
+
+.btn-glass:hover {
+  background: rgba(243, 237, 227, 0.15);
+}
+
+.deck-window {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid var(--line-sun);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.35);
+}
+
+.deck-window img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.rating-pill {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  background: rgba(8, 32, 40, 0.9);
+  border: 1px solid var(--line-sun);
+  color: var(--sun);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* 3-Stage Sunset Timeline Bar */
+.sunset-timeline {
+  margin-top: 26px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.stage-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(243, 237, 227, 0.05);
+  border: 1px solid var(--line-ocean);
+}
+
+.stage-time {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--sun);
+  min-width: 66px;
+}
+
+.stage-card h2 {
+  margin: 0 0 2px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink-light);
+}
+
+.stage-card p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+/* =========================================================
+   DRIFTWOOD LIGHT BAND — DRINKS & PETISCOS CARD GRID
+   ========================================================= */
+.menu-band {
+  background: var(--driftwood);
+  color: var(--ink-dark);
+  padding: 52px 0;
+}
+
+.kicker {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 6px;
+}
+
+.kicker--sun {
+  color: var(--sun);
+}
+
+.heading {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 6vw, 2.8rem);
+  font-weight: 600;
+  line-height: 1.08;
+}
+
+.subcopy {
+  margin: 0 0 22px;
+  font-size: 15px;
+  color: var(--muted-dark);
+  max-width: 54ch;
+}
+
+.subcopy--light {
+  color: var(--ink-soft);
+}
+
+.seg-switch {
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--driftwood-2);
+  margin-bottom: 22px;
+}
+
+.seg-btn {
+  border: 0;
+  background: transparent;
+  padding: 10px 16px;
+  border-radius: 9px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--muted-dark);
+  cursor: pointer;
+}
+
+.seg-btn.is-active {
+  background: var(--ocean-900);
+  color: var(--sun);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.deck-card {
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: #fffdf9;
+  border: 1px solid rgba(12, 46, 57, 0.12);
+}
+
+.deck-card.is-hidden {
+  display: none;
+}
+
+.deck-card-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.deck-card h3 {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink-dark);
+}
+
+.deck-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--coral);
+  background: rgba(228, 107, 57, 0.12);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.deck-card p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--muted-dark);
+}
+
+/* =========================================================
+   DAYBED & SUNSET TABLE WHATSAPP QUICK-BOOKER
+   ========================================================= */
+.book-band {
+  background: var(--ocean-900);
+  padding: 52px 0;
+  border-top: 1px solid var(--line-ocean);
+}
+
+.book-box {
+  padding: 22px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line-sun);
+}
+
+.book-fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.field label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--sun);
+  margin-bottom: 5px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 11px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--line-ocean);
+  background: var(--ocean-950);
+  color: var(--ink-light);
+  font-size: 14px;
+}
+
+.book-actions {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+/* =========================================================
+   VISIT & GOOGLE MAPS EMBED
+   ========================================================= */
+.visit-band {
+  background: var(--ocean-950);
+  padding: 52px 0 42px;
+  border-top: 1px solid var(--line-ocean);
+}
+
+.visit-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.visit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.v-tile {
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: rgba(243, 237, 227, 0.04);
+  border: 1px solid var(--line-ocean);
+}
+
+.v-tile h3 {
+  margin: 0 0 5px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sun);
+}
+
+.v-tile p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink-light);
+}
+
+.v-tile p + p {
+  margin-top: 3px;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+
+.map-wrap {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line-sun);
+  background: var(--ocean-900);
+  display: flex;
+  flex-direction: column;
+}
+
+.map-frame {
+  width: 100%;
+  height: 300px;
+  border: 0;
+  display: block;
+}
+
+.map-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 15px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.map-foot a {
+  color: var(--sun);
+  font-weight: 700;
+}
+
+.site-footer {
+  padding: 32px 0 38px;
+  border-top: 1px solid var(--line-ocean);
+  background: #05161c;
+  text-align: center;
+}
+
+.footer-logo {
+  height: 44px;
+  width: auto;
+  margin: 0 auto 10px;
+}
+
+.footer-meta {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.footer-credit {
+  margin: 0;
+  font-size: 12px;
+  color: rgba(184, 207, 214, 0.72);
+}
+
+/* =========================================================
+   DESKTOP (>= 860px)
+   ========================================================= */
+@media (min-width: 860px) {
+  .shell {
+    padding: 0 32px;
+  }
+
+  .hero {
+    padding: 48px 0 60px;
+  }
+
+  .hero-stack {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 44px;
+  }
+
+  .sunset-timeline {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .book-fields {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .visit-layout {
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: stretch;
+  }
+
+  .map-frame {
+    flex: 1;
+    min-height: 340px;
+  }
+}

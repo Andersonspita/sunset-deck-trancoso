@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 68" role="img" aria-label="Sunset Deck Bar — Trancoso">
+  <defs>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="60%" stop-color="#F28F3B"/>
+      <stop offset="100%" stop-color="#E45D35"/>
+    </linearGradient>
+  </defs>
+  <!-- Sun sinking over wooden deck slats / Atlantic horizon -->
+  <g transform="translate(6, 6)">
+    <circle cx="28" cy="28" r="26" fill="#0E3A47" stroke="#F4B24B" stroke-width="1.5"/>
+    <!-- Half sun -->
+    <path d="M 11 31 A 17 17 0 0 1 45 31 Z" fill="url(#sunGrad)"/>
+    <!-- Deck / wave horizon bars -->
+    <line x1="9" y1="35" x2="47" y2="35" stroke="#F3EDE3" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="13" y1="40.5" x2="43" y2="40.5" stroke="#F4B24B" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="18" y1="45.5" x2="38" y2="45.5" stroke="#E46B39" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- Coastal Wordmark -->
+  <text x="72" y="34" fill="#F3EDE3" font-family="'Plus Jakarta Sans', -apple-system, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="2.8">SUNSET</text>
+  <text x="73" y="51" fill="#F4B24B" font-family="'Plus Jakarta Sans', -apple-system, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="3.2">DECK BAR · NATIVOS</text>
+</svg>
